@@ -18,6 +18,7 @@
 | [Bagian B](#tot) | **ToT Project** | ESP32 DevKit V1 |
 | &nbsp;&nbsp;↳ [B1](#b1-smart-learning-signal-station) | Smart Learning Signal Station | ESP32 DevKit V1 |
 | &nbsp;&nbsp;↳ [B2](#b2-package-condition-box) | Package Condition Box | ESP32 DevKit V1 |
+| &nbsp;&nbsp;↳ [B3](#b3-irrigation-system-v2) | Irrigation System v2 | ESP8266 NodeMCU |
 
 <br><br><br>
 
@@ -705,6 +706,22 @@ Setiap LED wajib memakai resistor 220 Ω dengan pola:
 | Buzzer berbunyi terus | Kaki positif tersambung ke rail plus | Pindahkan kaki positif ke D2 |
 | Berat load cell tidak stabil | Platform tidak kosong saat boot atau kabel E/A tertukar | Kosongkan platform saat dinyalakan, cek warna kabel |
 | Reed switch selalu terbaca terbuka | Magnet tidak sejajar | Dekatkan dan sejajarkan magnet dengan reed switch | -->
+
+<br>
+
+---
+
+<a id="b3-irrigation-system-v2"></a>
+
+## B3. Irrigation System v2
+
+**Run Website:** not available
+
+### Schematic
+
+![Wiring Package Condition Box](https://github.com/NugrohoESBB/allProjectIoT/blob/main/projectToT/packageConditionBox/package%20condition%20box.png)
+
+### Documentation
 
 <br><br>
 
