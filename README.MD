@@ -719,9 +719,33 @@ Setiap LED wajib memakai resistor 220 Ω dengan pola:
 
 ### Schematic
 
-![Wiring Package Condition Box](https://github.com/NugrohoESBB/allProjectIoT/blob/main/projectToT/packageConditionBox/package%20condition%20box.png)
+![Wiring Package Condition Box](https://github.com/NugrohoESBB/allProjectIoT/blob/main/irrigationSystemToT041126/schematic.png)
 
 ### Documentation
+
+#### Soil Moisture Sensor → ESP8266 NodeMCU
+
+| PIN Soil | Type | Pin ESP8266 NodeMCU |
+| :-- | :-- | :-- |
+| `DATA` | Communication | `A0` |
+| `GND` | Ground | `GND` |
+| `VCC` | Power | `3.3V` |
+
+#### Relay 1 Channel → ESP8266 NodeMCU
+
+| PIN Relay | Type | Pin ESP8266 NodeMCU |
+| :-- | :-- | :-- |
+| `IN` | Communication | `D1 (GPIO5)` |
+| `GND` | Ground | `GND` |
+| `VCC` | Power | `5V` |
+
+#### Water Pump & Battery → Relay 1 Channel
+
+| PIN Water Pump & Battery | Type | Pin Relay & Battery |
+| :-- | :-- | :-- |
+| `VCC` | Power | `NO` |
+| `VCC Battery` | Power | `COM` |
+| `GND` | Ground | `GND Battery` |
 
 <br><br>
 
