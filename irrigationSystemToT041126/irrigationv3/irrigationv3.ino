@@ -2,7 +2,7 @@
 
 #include <Arduino.h>
 
-constexpr uint8_t PIN_RELAY = D1;
+constexpr uint8_t PIN_RELAY = 5;
 constexpr uint8_t PIN_SENSOR = A0;
 
 constexpr uint8_t RELAY_ON = LOW;
